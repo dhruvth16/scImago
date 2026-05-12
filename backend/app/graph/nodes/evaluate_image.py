@@ -1,9 +1,6 @@
-from google import genai
-from google.genai import types
 from pydantic import BaseModel
 import json
-
-client = genai.Client(api_key="AIzaSyBOwGTDMxo4lB2wjUTZ9UPZxz651GgSh6A")
+from app.api import client, types
 
 class ReturnType(BaseModel):
     gender: str

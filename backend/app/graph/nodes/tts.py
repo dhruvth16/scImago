@@ -1,9 +1,6 @@
-from google import genai
-from google.genai import types
 import wave
 import os
-
-client = genai.Client(api_key="AIzaSyBOwGTDMxo4lB2wjUTZ9UPZxz651GgSh6A")
+from app.api import client, types
 
 os.makedirs("app/generated", exist_ok=True)
 

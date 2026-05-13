@@ -1,7 +1,49 @@
-*.venv
-*.vscode
-__pycache__
-*.pyc
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor directories
+.vscode/
+.idea/
+
+# Python test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Environment variables
 .env
-venv
-*api.py
+.env.*
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Project-specific generated and uploaded content
+app/generated/
+uploads/
+
+# macOS
+.DS_Store
+
+# PyInstaller
+*.spec
